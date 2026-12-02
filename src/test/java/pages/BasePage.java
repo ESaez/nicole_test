@@ -31,7 +31,7 @@ public class BasePage {
         find(locator).click();
     }
 
-    public void type(By locator, String text) {
+    public void escribir(By locator, String text) {
         WebElement element = find(locator);
         element.clear();
         element.sendKeys(text);
