@@ -32,7 +32,7 @@ homePage.accederAURL(url);
     }
 
 
-    @And("hago clic en {string}")
+    @And("hago/hacer clic en {string}")
     public void hagoClicEn(String button) {
         switch (button){
             case "Sign In":

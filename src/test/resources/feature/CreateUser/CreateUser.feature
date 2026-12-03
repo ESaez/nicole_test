@@ -28,7 +28,7 @@ Feature: CreateUser
     And ingreso el estado "RM"
     And ingreso el zip "8320000"
     And ingreso el país "Chile"
-    And hago clic en "Save Account Information"
+    And hacer clic en "Save Account Information"
     Then me redirecciona a la página del catálogo de animales
     And no tengo una sesión iniciada
     #aca debo dejar en blanco el adress 2
