@@ -10,8 +10,8 @@ Feature: CreateUser
 
   Background:
     Given ingreso a "https://petstore.octoperf.com/catalog"
-    And hacer clic en "Sign In"
-    And hacer clic en "Register Now!"
+    And hacer click en "Sign In"
+    And hacer click en "Register Now!"
     Then estoy en la página de registro "https://petstore.octoperf.com/account/new"
 
   @TC-SIGNUP-01
@@ -28,7 +28,7 @@ Feature: CreateUser
     And ingreso el estado "RM"
     And ingreso el zip "8320000"
     And ingreso el país "Chile"
-    And hacer clic en "Save Account Information"
+    And hacer click en "Save Account Information"
     Then me redirecciona a la página del catálogo de animales
     And no tengo una sesión iniciada
     #aca debo dejar en blanco el adress 2
@@ -56,7 +56,7 @@ Feature: CreateUser
     And selecciono la categoría favorita "DOGS"
     And hacer check en la casilla "Enable MyList"
     And hacer check en la casilla "Enable MyBanner"
-    And hacer clic en "Save Account Information"
+    And hacer click en "Save Account Information"
     Then me redirecciona a la página del catálogo de animales
 
   @TC-SIGNUP-03
@@ -73,7 +73,7 @@ Feature: CreateUser
     And ingreso el estado "RM"
     And ingreso el zip "8320000"
     And ingreso el país "Chile"
-    And hacer clic en "Save Account Information"
+    And hacer click en "Save Account Information"
     Then sigo estando en en la página de registro
     And validar que aparezca mensaje de error que dice que el User ID debe tener 10 caracteres
     #aca se pide que el maximo de caracteres para username sea hasta 9
@@ -90,7 +90,7 @@ Feature: CreateUser
     And ingreso la informacion personal de la cuenta
       |First name|First name|Email|Phone|Address 1|Address 2|City|State|Zip|Country|
       |Ana  | Perez | ana.perez@testqa.com | 912345678| Calle Sol 123  |         | Santiago  |  RM   | 8320000  |Chile|
-    When hacer clic en "Save Account Information"
+    When hacer click en "Save Account Information"
     Then me redirecciona a la página del catálogo de animales
 
 
