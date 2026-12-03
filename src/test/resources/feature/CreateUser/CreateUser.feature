@@ -10,8 +10,8 @@ Feature: CreateUser
 
   Background:
     Given ingreso a "https://petstore.octoperf.com/catalog"
-    And hago clic en "Sign In"
-    And hago clic en "Register Now!"
+    And hacer clic en "Sign In"
+    And hacer clic en "Register Now!"
     Then estoy en la página de registro "https://petstore.octoperf.com/account/new"
 
   @TC-SIGNUP-01
@@ -90,7 +90,7 @@ Feature: CreateUser
     And ingreso la informacion personal de la cuenta
       |First name|First name|Email|Phone|Address 1|Address 2|City|State|Zip|Country|
       |Ana  | Perez | ana.perez@testqa.com | 912345678| Calle Sol 123  |         | Santiago  |  RM   | 8320000  |Chile|
-    When hago clic en "Save Account Information"
+    When hacer clic en "Save Account Information"
     Then me redirecciona a la página del catálogo de animales
 
 

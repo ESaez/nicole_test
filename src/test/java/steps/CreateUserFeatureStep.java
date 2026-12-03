@@ -32,8 +32,8 @@ homePage.accederAURL(url);
     }
 
 
-    @And("hago/hacer clic en {string}")
-    public void hagoClicEn(String button) {
+    @And("hacer clic en {string}")
+    public void hacerClicEn(String button) {
         switch (button){
             case "Sign In":
                 homePage.darClick();
