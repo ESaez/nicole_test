@@ -16,7 +16,6 @@ Feature: CreateUser
 
   @TC-SIGNUP-01
   Scenario: Registro exitoso con campos obligatorios
-    And hago clic en "Sign In"
     When ingreso el username "testerqa01"
     And ingreso el password "P@ssword2026"
     And repito el password "P@ssword2026"

@@ -22,6 +22,7 @@ public class CreateUserPage extends BasePage implements ButtonInterface {
     private By stateLocator = By.xpath("//*[@id=\"Catalog\"]/form/table[2]/tbody/tr[8]/td[2]/input");
     private By zipLocator = By.xpath("//*[@id=\"Catalog\"]/form/table[2]/tbody/tr[9]/td[2]/input");
     private By countryLocator = By.xpath("//*[@id=\"Catalog\"]/form/table[2]/tbody/tr[10]/td[2]/input");
+    private By submitClickLocator = By.xpath("//*[@id=\"Catalog\"]/form/input");
 
     // Botón "Save Account Information"
     private By saveAccountLocator = By.xpath("//*[@id=\"Catalog\"]/form//input[@value=\"Save Account Information\"]");
@@ -33,7 +34,7 @@ public class CreateUserPage extends BasePage implements ButtonInterface {
 
     @Override
     public void darClick() {
-        click(saveAccountLocator);
+        click(submitClickLocator);
     }
 
     public void escribirUserId(String userId) {
